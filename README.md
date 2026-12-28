@@ -203,11 +203,11 @@ Screenshots will be added here after capturing the customer portal, admin dashbo
 - Docker deployment.
 - Cloud hosting.
 
-## Database Design
+## Database ER Diagram
 
-The project uses two main tables: CUSTOMERS and LOAN_APPLICATIONS.
+The following diagram shows the database relationship between customers and loan applications.
 
-[View Database ER Diagram](docs/ER-DIAGRAM.md
+[View Database ER Diagram](docs/ER-DIAGRAM.md)
 
 ## 👨‍💻 Developer
 
